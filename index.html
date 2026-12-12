@@ -3,11 +3,11 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Daniel Martín · AI Engineer</title>
+<title>Daniel Martín · Desarrollador full stack con IA</title>
 <link rel="icon" type="image/png" href="favicon.png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
-<meta property="og:title" content="Daniel Martín · AI Engineer">
-<meta property="og:description" content="AI Engineer en Sevilla. Aplicaciones de IA que se pueden auditar: el modelo interpreta, el código verifica. Código público y cifras medidas.">
+<meta property="og:title" content="Daniel Martín · Desarrollador full stack con IA">
+<meta property="og:description" content="Construyo con IA herramientas para equipos no técnicos. Un curso gratuito de IA en el trabajo, NOGUM (oro en los AI Creativity Awards 2026) y proyectos con código público.">
 <meta property="og:locale" content="es_ES">
 <meta property="og:locale:alternate" content="en_GB">
 <link rel="canonical" href="https://epifaneia.dev/">
@@ -15,15 +15,14 @@
 <meta property="og:url" content="https://epifaneia.dev/">
 <meta property="og:type" content="website">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="description" content="Daniel Martín, AI Engineer en Sevilla: aplicaciones de IA que se pueden auditar, con código público y cifras medidas. / AI Engineer in Seville: auditable AI applications, public code, measured numbers.">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Daniel Martín","jobTitle":"AI Engineer","url":"https://epifaneia.dev","email":"mailto:danielmartin@epifaneia.dev","address":{"@type":"PostalAddress","addressLocality":"Sevilla","addressCountry":"ES"},"sameAs":["https://github.com/epifaneia","https://www.linkedin.com/in/epifaneia/","https://www.youtube.com/@epifaneiadev"]}</script>
+<meta name="description" content="Daniel Martín, desarrollador full stack con IA en Sevilla: herramientas para equipos no técnicos, construidas con Claude Code y con código público. / Full-stack developer with AI in Seville: tools for non-technical teams, built with Claude Code, public code.">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Daniel Martín","jobTitle":"Desarrollador full stack con IA","url":"https://epifaneia.dev","email":"mailto:danielmartin@epifaneia.dev","address":{"@type":"PostalAddress","addressLocality":"Sevilla","addressCountry":"ES"},"award":"Gold, AI Creativity Awards 2026 (Responsible AI Creativity)","sameAs":["https://github.com/epifaneia","https://www.linkedin.com/in/epifaneia/"]}</script>
 <style>
 :root{
   /* Paleta P1 · petróleo sobre papel. Todos los textos pasan AA (4,5:1) sobre --bg y --oat. */
   --bg:#F7F5F0; --oat:#EFEBE3; --tinta:#1F2328; --suave:#5B6470; --linea:#D8D3C8;
   --petroleo:#0F5C63; --petroleo-bg:#DCEBEC; --petroleo-oscuro:#0B4A50;
-  --verde:#0B6E4F; --verde-bg:#DDEFE6; --ambar:#8F5A00; --ambar-bg:#F6E7C4;
-  --bermellon:#B23A1D; --bermellon-bg:#F8E3DC;
+  --verde:#0B6E4F; --verde-bg:#DDEFE6; --oro:#8F5A00; --oro-bg:#F6E7C4;
   --sans:"Inter","Segoe UI Variable","Segoe UI",-apple-system,BlinkMacSystemFont,Roboto,Helvetica,Arial,sans-serif;
   --mono:"JetBrains Mono","Cascadia Code",Consolas,monospace;
 }
@@ -38,26 +37,33 @@ body.en .es{display:none!important}
 /* cabecera */
 header{position:sticky;top:0;background:rgba(247,245,240,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--linea);z-index:10}
 header .wrap{display:flex;align-items:center;justify-content:space-between;height:60px}
-.logo{font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--petroleo);font-size:.92rem}
-.logo b{font-weight:300;color:var(--petroleo)}
+.logo{font-weight:600;color:var(--petroleo);font-size:1rem;letter-spacing:.01em}
 nav a{color:var(--suave);font-size:.9rem;margin-left:20px}
 nav a:hover{color:var(--petroleo);text-decoration:none}
 .lang{margin-left:22px;font:600 .76rem var(--mono);border:1px solid var(--linea);border-radius:999px;padding:4px 11px;cursor:pointer;color:var(--suave);background:var(--bg)}
 .lang span.on{color:var(--petroleo)}
 /* hero */
 .hero-bg{background:linear-gradient(180deg,var(--oat) 0%,var(--bg) 70%)}
-.hero{padding:88px 0 40px;display:grid;grid-template-columns:1.5fr 1fr;gap:48px;align-items:center}
-.hero h1{font-size:2.9rem;line-height:1.1;margin:0 0 16px;letter-spacing:-.02em;font-weight:600;color:var(--petroleo)}
+.hero{padding:80px 0 40px;display:grid;grid-template-columns:1.5fr 1fr;gap:48px;align-items:center}
+.hero h1{font-size:2.7rem;line-height:1.12;margin:0 0 18px;letter-spacing:-.02em;font-weight:600;color:var(--petroleo)}
 .hero .quien{font:500 .74rem var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--petroleo);margin:0 0 12px}
-.hero .claim{font-size:1.16rem;line-height:1.5;color:var(--tinta);margin:0 0 22px;max-width:600px}
-.hero .frases{font:.92rem/1.75 var(--mono);color:var(--suave);margin:0 0 30px}
-.hero .frases span{display:block}
-.foto{aspect-ratio:1/1;border-radius:6px;background:var(--oat);border:1px solid var(--linea);display:flex;align-items:center;justify-content:center;color:var(--suave);font:.8rem var(--mono);text-align:center;overflow:hidden}
-.foto img{width:100%;height:100%;object-fit:cover}
+.hero .claim{font-size:1.14rem;line-height:1.55;color:var(--tinta);margin:0 0 22px;max-width:600px}
+.foto{aspect-ratio:1/1;border-radius:6px;background:var(--oat);border:1px solid var(--linea);overflow:hidden}
+.foto img{width:100%;height:100%;object-fit:cover;display:block}
+.disp{font:500 .8rem var(--mono);color:var(--verde);margin:0 0 26px}
 .cta{display:inline-block;background:var(--petroleo);color:#fff;font-weight:600;padding:11px 20px;border-radius:4px}
 .cta:hover{text-decoration:none;background:var(--petroleo-oscuro)}
 .cta2{display:inline-block;color:var(--petroleo);border:1px solid var(--petroleo);background:var(--bg);padding:11px 20px;border-radius:4px;margin-left:10px}
 .cta2:hover{text-decoration:none;background:var(--petroleo-bg)}
+/* tres hechos bajo el hero */
+.hechos{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;padding:0 0 56px}
+.hecho{display:block;background:var(--bg);border:1px solid var(--linea);border-top:3px solid var(--petroleo);border-radius:6px;padding:16px 18px;color:var(--tinta)}
+.hecho.oro{border-top-color:var(--oro)}
+.hecho:hover{text-decoration:none;border-color:var(--petroleo)}
+.hecho b{display:block;font:600 1.45rem/1.15 var(--sans);color:var(--petroleo);margin-bottom:6px}
+.hecho.oro b{color:var(--oro)}
+.hecho>span{font-size:.92rem;line-height:1.45;color:var(--suave)}
+.hecho u{text-decoration:none;color:var(--petroleo);font-weight:600;white-space:nowrap}
 /* secciones */
 section{padding:72px 0}
 section+section{border-top:1px solid var(--linea)}
@@ -66,99 +72,26 @@ h2 .k{display:block;font:500 .7rem var(--mono);letter-spacing:.14em;text-transfo
 .lede{color:var(--suave);font-size:1.08rem;margin:0 0 30px;max-width:740px}
 h3{font-size:1.08rem;margin:0 0 8px;color:var(--tinta)}
 p{margin:0 0 14px}
-ul{margin:0 0 14px;padding-left:20px}
-li{margin-bottom:6px}
-.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
-.card{background:var(--oat);border-radius:6px;padding:22px 24px;border:1px solid var(--linea)}
-.card.b{background:var(--petroleo-bg)} .card.s{background:var(--verde-bg)} .card.o{background:var(--ambar-bg)}
-.card .cab{display:block;font:500 .7rem var(--mono);letter-spacing:.14em;text-transform:uppercase;color:#fff;background:var(--petroleo);padding:8px 12px;border-radius:4px;margin:-8px -10px 16px;text-align:center}
-.card.o .cab{background:var(--ambar)} .card.s .cab{background:var(--verde)} .card.b .cab{background:var(--petroleo)}
-.card p{font-size:.95rem}
-.card ul{font-size:.92rem;padding-left:18px}
-.card .l{margin-top:14px;font-size:.92rem;font-weight:600}
-.pill{display:inline-block;font:600 .64rem var(--sans);letter-spacing:.08em;text-transform:uppercase;padding:2px 9px;border-radius:999px;color:#fff;vertical-align:middle;margin-left:6px}
-.pill.t{background:var(--ambar)} .pill.n{background:var(--petroleo)}
-/* pasos */
-.pasos{display:grid;grid-template-columns:repeat(5,1fr);gap:12px;margin:26px 0 18px}
-.paso{border-radius:4px;padding:16px 14px;min-height:170px;background:var(--verde-bg);border-left:4px solid var(--verde)}
-.paso.llm{background:var(--ambar-bg);border-left-color:var(--ambar)}
-.paso b{display:block;font:500 .66rem/1.3 var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--verde);margin-bottom:8px}
-.paso.llm b{color:var(--ambar)}
-.paso span{display:block;font-size:.88rem;line-height:1.45}
-.leyenda{display:flex;gap:18px;flex-wrap:wrap;font-size:.82rem;color:var(--suave)}
-.leyenda i{display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:6px;vertical-align:-1px}
-/* pilares de regulación */
-.pilares{display:grid;gap:14px}
-.pilar{display:grid;grid-template-columns:64px 1fr;border:1px solid var(--linea);border-radius:4px;overflow:hidden;background:var(--bg)}
-.pilar .n{display:flex;justify-content:center;padding-top:18px;color:#fff;font:600 1.5rem var(--mono)}
-.pilar.p1 .n{background:var(--petroleo)} .pilar.p2 .n{background:var(--verde)} .pilar.p3 .n{background:var(--ambar)}
-.pilar .c{padding:16px 22px 14px}
-.pilar h3{margin:0 0 8px}
-.pilar p{margin:0 0 10px;font-size:.98rem;max-width:800px}
-.pilar .iso,.card .iso{font:500 .68rem var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--suave);margin-top:6px}
-.tray{display:grid;grid-template-columns:max-content 1fr;gap:8px 18px;margin:0 0 26px;max-width:740px}
+/* proyectos */
+.repos{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-bottom:18px}
+.repos.uno{grid-template-columns:1fr}
+.repo{border:1px solid var(--linea);border-radius:6px;padding:20px 22px;background:var(--oat)}
+.repo.dest{background:var(--petroleo-bg);border-color:var(--petroleo)}
+.repo.premio{background:var(--oro-bg);border-color:var(--oro);display:grid;grid-template-columns:1fr 150px;gap:24px;align-items:center}
+.repo .k{font:500 .66rem var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--petroleo);margin-bottom:6px}
+.repo.premio .k{color:var(--oro)}
+.repo h3{margin-bottom:6px}
+.repo p{font-size:.95rem;color:var(--tinta)}
+.repo .l{font-weight:600;font-size:.92rem;margin:0}
+.repo .laurel{width:150px;height:150px;display:block}
+.mas{font-size:.95rem;color:var(--suave);margin-top:8px}
+/* quién soy */
+#quien p{max-width:760px}
+.tray{display:grid;grid-template-columns:max-content 1fr;gap:8px 18px;margin:26px 0;max-width:760px}
 .tray dt{font:500 .8rem/1.6 var(--mono);color:var(--suave);font-variant-numeric:tabular-nums}
 .tray dd{margin:0}
-@media (max-width:560px){.tray{grid-template-columns:1fr;gap:2px}.tray dd{margin-bottom:10px}}
-.pilar .nota{color:var(--suave);font-size:.88rem}
-.pilar ul{margin:4px 0 10px;padding-left:18px;font-size:.93rem;max-width:800px}
-.pilar li{margin-bottom:4px}
-/* pasos sobre un raíl (solo el pilar 2); los puntos, un tono por debajo de la banda, todos iguales y AA sobre blanco */
-.pilar.p1{--dot:#2F7379;--rail:var(--petroleo-bg)}
-.pilar.p2{--dot:#237A5B;--rail:var(--verde-bg)}
-.pilar.p3{--dot:#96621A;--rail:var(--ambar-bg)}
-.steps{margin:14px 0 4px 10px;padding-left:30px;border-left:2px solid var(--rail);max-width:800px}
-.st{position:relative;margin:0 0 16px}
-.st::before{content:attr(data-n);position:absolute;left:-44px;top:0;width:26px;height:26px;border-radius:50%;background:var(--dot);color:#fff;font:600 .66rem var(--mono);display:flex;align-items:center;justify-content:center}
-.st h4{margin:0 0 4px;font-size:1rem;font-weight:600;color:var(--tinta);line-height:26px}
-.st h4 small{display:block;line-height:1.3;font-weight:400;color:var(--suave);font-size:.86rem;margin-top:2px}
-.st p{margin:0;font-size:.93rem}
-.st ul{margin:4px 0 0;padding-left:18px;font-size:.93rem}
-.st li{margin-bottom:4px}
-/* cómo empezar: cinco estaciones */
-.camino{display:grid;grid-template-columns:repeat(3,1fr) 1.4fr;gap:12px;position:relative;margin-top:28px}
-.camino::before{content:"";position:absolute;left:0;right:0;top:11px;height:2px;background:var(--linea)}
-.est{position:relative;padding-top:34px;display:flex;flex-direction:column}
-.est .cuando{position:absolute;top:0;left:0;font:600 .62rem var(--mono);letter-spacing:.06em;text-transform:uppercase;color:#fff;background:var(--petroleo);padding:4px 10px;border-radius:999px;white-space:nowrap}
-.est .caja{background:var(--bg);border:1px solid var(--linea);border-top:4px solid var(--petroleo);border-radius:4px;padding:14px 16px 12px;flex:1;display:flex;flex-direction:column}
-.est .k{font:500 .64rem var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--suave)}
-.est h3{margin:4px 0 8px;font-size:1.02rem}
-.est p{font-size:.9rem;margin:0 0 10px}
-.est .lleva{font-size:.86rem;color:var(--suave);border-top:1px solid var(--linea);padding-top:8px;margin-top:auto}
-.est .gratis{display:inline-block;font:600 .64rem var(--mono);letter-spacing:.08em;text-transform:uppercase;color:#fff;background:var(--verde);padding:2px 8px;border-radius:999px;margin-left:6px;vertical-align:middle}
-.est .l{font-size:.86rem;font-weight:600;margin:8px 0 0}
-.fases{list-style:none;padding:0;margin:0 0 10px}
-.fases li{font-size:.86rem;margin-bottom:8px}
-.fases b{display:block;font:600 .62rem var(--mono);letter-spacing:.06em;color:var(--petroleo);text-transform:uppercase;margin-bottom:1px}
-.descuenta{margin:26px 0 0;font-size:1.2rem;font-weight:600;color:var(--petroleo)}
-/* el viaje */
-#viaje p{max-width:760px}
-#viaje .lede{margin-bottom:16px}
-#viaje h3{margin-top:36px}
-#viaje .lema{font-weight:600;color:var(--petroleo);margin:0 0 12px}
-/* repos */
-.repos{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
-.repo{border:1px solid var(--linea);border-radius:6px;padding:20px 22px;background:var(--oat)}
-.repo .k{font:500 .66rem var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--petroleo);margin-bottom:6px}
-.repo h3{margin-bottom:6px}
-.repo p{font-size:.93rem;color:var(--suave)}
-.repo .l{font-weight:600;font-size:.92rem}
-.grupo{margin:34px 0 12px;font:500 .72rem var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--petroleo)}
-.grupo:first-of-type{margin-top:6px}
-.repo.dest{background:var(--petroleo-bg);border-color:var(--petroleo)}
-.disp{font:500 .8rem var(--mono);color:var(--verde);margin:0 0 26px}
-.pruebas{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;padding:0 0 56px}
-.prueba{display:block;background:var(--bg);border:1px solid var(--linea);border-top:3px solid var(--petroleo);border-radius:6px;padding:16px 18px;color:var(--tinta)}
-.prueba:hover{text-decoration:none;border-color:var(--petroleo)}
-.prueba b{display:block;font:600 1.7rem/1.1 var(--mono);color:var(--petroleo);margin-bottom:6px;font-variant-numeric:tabular-nums}
-.prueba span{font-size:.92rem;line-height:1.45;color:var(--suave)}
-.prueba u{text-decoration:none;color:var(--petroleo);font-weight:600;white-space:nowrap}
-.repos.uno{grid-template-columns:1fr}
 .herr{font-size:.92rem;color:var(--suave);max-width:760px}
-.cierre{font-size:1.25rem;color:var(--petroleo);font-weight:600;margin:28px 0 0}
 footer{padding:44px 0 64px;border-top:1px solid var(--linea);color:var(--suave);font-size:.9rem}
-footer .sutil{margin-top:22px;font-size:.82rem;color:#8a8f96}
-footer .sutil a{color:#8a8f96}
 @media (max-width:800px){
   html,body{overflow-x:hidden}
   header{position:static}
@@ -168,36 +101,30 @@ footer .sutil a{color:#8a8f96}
   .lang{margin-left:auto}
   .wrap{padding:0 20px}
   .hero{grid-template-columns:1fr;padding:36px 0 32px;gap:28px}
-  .hero h1{font-size:2.1rem}
-  .hero .claim{font-size:1.05rem}
+  .hero h1{font-size:2rem}
+  .hero .claim{font-size:1.04rem}
   .hero .quien{font-size:.68rem}
-  .hero .frases{font-size:.84rem}
   .foto{max-width:220px}
   .cta,.cta2{display:block;margin:0 0 10px;text-align:center}
   section{padding:48px 0}
   h2{font-size:1.45rem}
-  .grid3,.repos,.pasos,.pruebas{grid-template-columns:1fr}
-  .pruebas{padding-bottom:36px}
-  .paso{min-height:0}
-  .pilar{grid-template-columns:44px 1fr}
-  .pilar .c{padding:14px 14px 12px}
-  .camino{grid-template-columns:1fr;gap:18px} .camino::before{display:none}
-  .steps{margin-left:4px;padding-left:22px} .st::before{left:-36px;width:22px;height:22px;font-size:.6rem} .st h4{line-height:22px}
-  .pilar .n{font-size:1.1rem;padding-top:15px}
+  .repos,.hechos{grid-template-columns:1fr}
+  .hechos{padding-bottom:36px}
+  .repo.premio{grid-template-columns:1fr}
+  .repo .laurel{width:120px;height:120px}
 }
+@media (max-width:560px){.tray{grid-template-columns:1fr;gap:2px}.tray dd{margin-bottom:10px}}
 </style>
 </head>
 <body class="es">
 
 <header>
 <div class="wrap">
-  <a class="logo" href="#top" style="display:flex;align-items:center;gap:10px"><img src="logo-icono.png" alt="epifaneia · inicio" style="height:38px;display:block"></a>
+  <a class="logo" href="#top">Daniel Martín</a>
   <nav>
-    <a href="#repos"><span class="es">Código</span><span class="en">Code</span></a>
-    <a href="#pasos"><span class="es">Método</span><span class="en">Method</span></a>
-    <a href="#regulacion"><span class="es">Regulación</span><span class="en">Regulation</span></a>
-    <a href="#viaje"><span class="es">Quién soy</span><span class="en">About me</span></a>
-    <a href="cv/Daniel_Martin_AI_Engineer_ES.pdf" class="es">CV</a><a href="cv/Daniel_Martin_AI_Engineer_EN.pdf" class="en">CV</a>
+    <a href="#proyectos"><span class="es">Proyectos</span><span class="en">Projects</span></a>
+    <a href="#quien"><span class="es">Quién soy</span><span class="en">About me</span></a>
+    <a href="cv/Daniel_Martin_Desarrollador_IA_ES.pdf" class="es">CV</a><a href="cv/Daniel_Martin_AI_Developer_EN.pdf" class="en">CV</a>
     <a href="#contacto"><span class="es">Contacto</span><span class="en">Contact</span></a>
     <button class="lang" id="lang" aria-label="Idioma / Language"><span data-l="es">ES</span> · <span data-l="en">EN</span></button>
   </nav>
@@ -211,231 +138,104 @@ footer .sutil a{color:#8a8f96}
 <div class="wrap">
 <div class="hero">
   <div>
-    <p class="quien"><span class="es">Daniel Martín · AI Engineer · Sevilla</span><span class="en">Daniel Martín · AI Engineer · Seville</span></p>
-    <h1><span class="es">Aplicaciones de IA que se pueden auditar</span><span class="en">AI applications you can audit</span></h1>
+    <p class="quien"><span class="es">Daniel Martín · desarrollador full stack con IA · Sevilla</span><span class="en">Daniel Martín · full-stack developer with AI · Seville</span></p>
+    <h1><span class="es">Construyo con IA herramientas para equipos no técnicos</span><span class="en">With AI, I build tools for non-technical teams</span></h1>
     <p class="claim">
-      <span class="es">Diseño y construyo aplicaciones de IA para entornos donde la normativa manda. El modelo interpreta; el código verifica cada respuesta y deja registro de quién hizo qué. Todo con código público y cifras medidas. Busco incorporarme a un equipo que lleve IA a producción.</span>
-      <span class="en">I design and build AI applications for settings where regulation rules. The model interprets; code verifies every answer and keeps a record of who did what. All with public code and measured numbers. I am looking to join a team that takes AI into production.</span>
+      <span class="es">Escucho el problema, construyo la mejora y compruebo lo que genera la IA antes de darlo por bueno. Trabajo con asistentes de IA, sobre todo Claude Code, y llevo años al otro lado, atendiendo a clientes: ahí aprendí a entender qué necesita de verdad quien cuenta un problema.</span>
+      <span class="en">I listen to the problem, build the fix and check what the AI writes before I call it done. I work with AI coding assistants, mostly Claude Code, and I have spent years on the other side, supporting customers: that is where I learned to understand what the person telling a problem really needs.</span>
     </p>
-    <p class="frases">
-      <span class="es"><span>La IA tiene riesgos.</span><span>El código los acota.</span><span>La norma responde de lo que queda.</span></span>
-      <span class="en"><span>AI carries risk.</span><span>Code bounds it.</span><span>The standard answers for what remains.</span></span>
-    </p>
-    <p class="disp"><span class="es">Disponibilidad inmediata · Sevilla o remoto</span><span class="en">Available now · Seville or remote</span></p>
-    <a class="cta es" href="cv/Daniel_Martin_AI_Engineer_ES.pdf">CV en PDF</a><a class="cta en" href="cv/Daniel_Martin_AI_Engineer_EN.pdf">CV as PDF</a>
-    <a class="cta2" href="#repos"><span class="es">Ver las pruebas</span><span class="en">See the proof</span></a>
+    <p class="disp"><span class="es">Disponibilidad inmediata · Sevilla o remoto · español e inglés (C1)</span><span class="en">Available now · Seville or remote · Spanish and English (C1)</span></p>
+    <a class="cta es" href="cv/Daniel_Martin_Desarrollador_IA_ES.pdf">CV en PDF</a><a class="cta en" href="cv/Daniel_Martin_AI_Developer_EN.pdf">CV as PDF</a>
+    <a class="cta2" href="#proyectos"><span class="es">Ver lo que he construido</span><span class="en">See what I have built</span></a>
   </div>
-  <div class="foto" id="foto">
+  <div class="foto">
     <img src="foto.jpg" alt="Daniel Martín">
   </div>
 </div>
-<div class="pruebas">
-  <a class="prueba" href="https://github.com/epifaneia/ctsm"><b>9 / 9</b><span class="es">requisitos de cliente auditados contra un manual de 1.136 páginas, sin un solo falso «cumple». <u>CTSM →</u></span><span class="en">customer requirements audited against a 1,136-page manual, with not one false "compliant". <u>CTSM →</u></span></a>
-  <a class="prueba" href="https://mildew-8ygp4es5aitvvhp8buud32.streamlit.app"><b>879 / 879</b><span class="es">en test, con imágenes que el modelo nunca vio. <u>Pruébalo →</u></span><span class="en">on test, on images the model never saw. <u>Try it →</u></span></a>
-  <a class="prueba" href="https://github.com/epifaneia/reqif-extractor"><b>167 / 170</b><span class="es">identificadores inventados por el modelo cuando el código no los comprueba. Con la comprobación, ninguno llega al fichero. <u>reqif-extractor →</u></span><span class="en">identifiers invented by the model when code does not check them. With the check, none reaches the file. <u>reqif-extractor →</u></span></a>
+<div class="hechos">
+  <a class="hecho oro" href="https://aicreativityawards.com/results/project/AICA-D244BA85"><b><span class="es">Oro</span><span class="en">Gold</span></b><span class="es">en los AI Creativity Awards 2026, con NOGUM, mi juego de rol construido con IA. <u>Ver el premio →</u></span><span class="en">at the AI Creativity Awards 2026, with NOGUM, my role-playing game built with AI. <u>See the award →</u></span></a>
+  <a class="hecho es" href="https://epifaneia.dev/tutorial/"><b>Un curso gratuito</b><span>de IA en el trabajo, escrito para cinco roles, en español y en inglés. <u>Empezar →</u></span></a>
+  <a class="hecho en" href="https://epifaneia.dev/tutorial/?lang=en"><b>A free course</b><span>on AI at work, written for five roles, in Spanish and English. <u>Start →</u></span></a>
+  <a class="hecho" href="https://github.com/epifaneia/reqif-extractor"><b><span class="es">En uso real</span><span class="en">In real use</span></b><span class="es">de junio a septiembre de 2026: una herramienta para un ingeniero de automoción, cada entrega revisada por él. <u>Ver el código →</u></span><span class="en">from June to September 2026: a tool for an automotive engineer, every delivery reviewed by him. <u>See the code →</u></span></a>
 </div>
 </div>
 </div>
 
 <div class="wrap">
 
-<!-- ================= REPOS ================= -->
-<section id="repos">
-  <h2><span class="k"><span class="es">Las pruebas, en el código</span><span class="en">The proof, in code</span></span>
-    <span class="es">Lo que he construido</span><span class="en">What I have built</span></h2>
+<!-- ================= PROYECTOS ================= -->
+<section id="proyectos">
+  <h2><span class="k"><span class="es">Proyectos</span><span class="en">Projects</span></span>
+    <span class="es">Lo que he construido con IA</span><span class="en">What I have built with AI</span></h2>
   <p class="lede">
-    <span class="es">Todo público: el código, los datos, las cifras medidas y, en cada app de IA, lo que no hace. Donde se puede probar sin instalar nada, el enlace está en la tarjeta.</span><span class="en">All public: the code, the data, the measured numbers and, in every AI app, what it does not do. Where you can try it without installing anything, the link is on the card.</span>
+    <span class="es">Todo público, con su código. Donde se puede probar sin instalar nada, el enlace está en la tarjeta.</span><span class="en">All public, with its code. Where you can try it without installing anything, the link is on the card.</span>
   </p>
-  <h3 class="grupo"><span class="es">IA · los cinco pasos</span><span class="en">AI · the five steps</span></h3>
-  <div class="repos">
-    <div class="repo dest">
-      <div class="k"><span class="es">IA · demo en un comando</span><span class="en">AI · one-command demo</span></div>
-      <h3>CTSM</h3>
-      <p><span class="es">Audita requisitos de cliente contra el manual del proveedor y devuelve el mismo ReqIF con el veredicto y la cita en su página. El modelo nunca escribe una ubicación, y el código comprueba cada cita contra el manual: en su propia medición, el modelo citó «4 to 16 MHz» y el manual dice «3 to 25». Local, sin red; una interfaz con demo que se abre sin instalar ningún modelo.</span><span class="en">Audits customer requirements against the supplier's manual and returns the same ReqIF with the verdict and the quote on its page. The model never writes a location, and code checks every quote against the manual: in its own measured run, the model quoted "4 to 16 MHz" and the manual says "3 to 25". Local, offline; an interface with a demo that opens without installing any model.</span></p>
-      <p class="l"><a href="https://github.com/epifaneia/ctsm">github.com/epifaneia/ctsm →</a></p>
-    </div>
-    <div class="repo">
-      <div class="k"><span class="es">Código · en uso real</span><span class="en">Code · in real use</span></div>
-      <h3><span class="es">Extractor ReqIF</span><span class="en">ReqIF extractor</span></h3>
-      <p><span class="es">De un PDF de especificación a un fichero de requisitos importable, con jerarquía, identificadores verbatim y auditoría de posición. Unas quince veces más barato que mirar el PDF entero, conservando el 98,4 % de los ítems. En uso de junio a septiembre de 2026: encargos recurrentes de un ingeniero senior de un proveedor de automoción Tier 1, con su autorización para procesar las especificaciones en la nube, cada entrega revisada por él.</span><span class="en">From a specification PDF to an importable requirements file, with hierarchy, verbatim identifiers and positional audit. About fifteen times cheaper than looking at the whole PDF, keeping 98.4% of the items. In use from June to September 2026: recurring engagements for a senior engineer at a Tier 1 automotive supplier, with the client's authorisation to process the specifications in the cloud, every delivery reviewed by him.</span></p>
-      <p class="l"><a href="https://github.com/epifaneia/reqif-extractor">github.com/epifaneia/reqif-extractor →</a></p>
-    </div>
-    <div class="repo">
-      <div class="k"><span class="es">IA · el kit</span><span class="en">AI · the kit</span></div>
-      <h3><span class="es">El kit</span><span class="en">The kit</span></h3>
-      <p><span class="es">Las piezas de los cinco pasos, sacadas de los pipelines de arriba: limpieza, contexto, citas verificables, política de identificadores, comparación de ida y vuelta y los tres cables de custodia. Un pipeline nuevo empieza con ellas.</span><span class="en">The parts of the five steps, taken from the pipelines above: cleaning, context, verifiable quotes, identifier policy, round-trip comparison and the three custody wires. A new pipeline starts with them.</span></p>
-      <p class="l"><a href="https://github.com/epifaneia/toolkit">github.com/epifaneia/toolkit →</a></p>
-    </div>
-  </div>
-  <h3 class="grupo"><span class="es">Código · integrado con lo que ya usa una empresa</span><span class="en">Code · wired into what a company already uses</span></h3>
-  <div class="repos">
-    <div class="repo dest">
-      <div class="k"><span class="es">Código · prueba de concepto con un ERP</span><span class="en">Code · ERP proof of concept</span></div>
-      <h3>Ordena</h3>
-      <p><span class="es">Un correo a medias o una nota de voz de WhatsApp entra en Business Central como pedido sin registrar: cliente, artículos y fecha resueltos por código contra los maestros del ERP, lo dudoso marcado y una persona que valida. Modelo y transcripción en local, autenticación con Entra ID y siete decisiones de diseño documentadas, de «Business Central o ERP a medida» a «hacer o comprar». Sobre los datos de demostración de Microsoft.</span><span class="en">A half-written email or a WhatsApp voice note lands in Business Central as an unposted sales order: customer, items and date resolved in code against the ERP's master data, anything doubtful flagged, and a person who validates. Local model and transcription, Entra ID authentication and seven documented design decisions, from "Business Central or a custom ERP" to "build or buy". On Microsoft's demo data.</span></p>
-      <p class="l"><a href="https://github.com/epifaneia/ordena">github.com/epifaneia/ordena →</a></p>
-    </div>
-    <div class="repo">
-      <div class="k"><span class="es">Código · full stack</span><span class="en">Code · full stack</span></div>
-      <h3><span class="es">Estudio de viabilidad de IA</span><span class="en">AI feasibility study</span></h3>
-      <p><span class="es">De un formulario a un estudio en PDF: una investigación autónoma por cientos de páginas, convertida por código en un informe con estructura fija, que responde a preguntas fijas y cita sus fuentes. Formulario, servidor FastAPI, panel y revisión humana antes de enviar.</span><span class="en">From a form to a PDF study: an autonomous research run across hundreds of pages, turned by code into a report with a fixed structure that answers fixed questions and cites its sources. Form, FastAPI server, panel and human review before sending.</span></p>
-      <p class="l"><a href="https://github.com/epifaneia/feasibility-study">github.com/epifaneia/feasibility-study →</a></p>
-    </div>
-    <div class="repo">
-      <div class="k"><span class="es">Código · producto</span><span class="en">Code · product</span></div>
-      <h3>askhub</h3>
-      <p><span class="es">Pregunta en lenguaje natural a todo tu espacio de trabajo: Discord y Trello por API, índice local en un solo fichero, actas transcritas en local y un bot que responde al momento el estado de cada proyecto. Cero euros.</span><span class="en">Ask your whole workspace in plain language: Discord and Trello over their APIs, a single-file local index, minutes transcribed locally and a bot that answers the state of every project on the spot. Zero euros.</span></p>
-      <p class="l"><a href="https://github.com/epifaneia/askhub">github.com/epifaneia/askhub →</a></p>
-    </div>
-  </div>
-  <h3 class="grupo"><span class="es">Rescatados del bootcamp, medidos de nuevo</span><span class="en">Rescued from the bootcamp, measured again</span></h3>
-  <div class="repos">
-    <div class="repo">
-      <div class="k"><span class="es">Código · Django y un bibliotecario con IA</span><span class="en">Code · Django and an AI librarian</span></div>
-      <h3>Neuralib</h3>
-      <p><span class="es">Mi biblioteca en Django del bootcamp de 2023, reescrita: 300 libros de dominio público y un bibliotecario que lee el catálogo entero en una llamada, solo recomienda de él y cita la línea del resumen que lo respalda; el código comprueba que la cita existe. Django 5.2, PostgreSQL y 72 tests en CI. Medido con 54 preguntas escritas a mano: recomienda el libro esperado en 48 de 50.</span><span class="en">My 2023 bootcamp Django library, rewritten: 300 public-domain books and a librarian that reads the whole catalog in one call, only recommends from it and quotes the line of the summary that backs it; code checks the quote exists. Django 5.2, PostgreSQL and 72 tests in CI. Measured with 54 hand-written questions: it recommends the expected book in 48 of 50.</span></p>
-      <p class="l"><a href="https://neuralib-m8q6.onrender.com"><span class="es">Probar la biblioteca →</span><span class="en">Try the library →</span></a> · <a href="https://github.com/epifaneia/neuralib">github.com/epifaneia/neuralib →</a></p>
-    </div>
-    <div class="repo">
-      <div class="k"><span class="es">ML · se prueba en el navegador</span><span class="en">ML · try it in the browser</span></div>
-      <h3>Mildew</h3>
-      <p><span class="es">Mi clasificador de hojas de cerezo de 2024, una CNN en Keras, rescatado con una partición limpia: quité las 1.393 imágenes duplicadas del dataset y el aumento de datos va después de partir, así que el test solo tiene imágenes que el modelo nunca vio. Acierta 879 de 879, y el propio notebook comprueba que no queden casi duplicados. Tres notebooks guardados con sus salidas y una app en Streamlit.</span><span class="en">My 2024 cherry leaf classifier, a CNN in Keras, rescued with a clean split: I removed the dataset's 1,393 duplicate images and moved augmentation after the split, so the test set only holds images the model never saw. It gets 879 of 879, and the notebook itself checks that no near duplicates remain. Three notebooks saved with their outputs and a Streamlit app.</span></p>
-      <p class="l"><a href="https://mildew-8ygp4es5aitvvhp8buud32.streamlit.app"><span class="es">Probar la app →</span><span class="en">Try the app →</span></a> · <a href="https://github.com/epifaneia/mildew">github.com/epifaneia/mildew →</a></p>
-    </div>
-  </div>
-  <h3 class="grupo"><span class="es">Producto · la voz, sin pantalla</span><span class="en">Product · voice, no screen</span></h3>
-  <div class="repos uno">
-    <div class="repo dest">
-      <div class="k"><span class="es">App Android · se instala en cinco minutos</span><span class="en">Android app · installs in five minutes</span></div>
-      <h3>Asimétrica</h3>
-      <p><span class="es">La voz se está optimizando para la velocidad, y la velocidad está reñida con el trabajo intelectual riguroso. Asimétrica va al revés: hablas paseando por unos auriculares de cable, un modelo fuerte piensa con calma y te contesta al oído, y el móvil no sale del bolsillo. Un modelo por etapa, una biblioteca con tu propia obra como canon y una bandeja que no pierde ni un turno de voz si falla la red. Antes de quedarme con llamadas propias medí CrewAI en la misma tarea: 6 de 10 con 96 llamadas al modelo, frente a 9 de 10 con 10.</span><span class="en">Voice is being optimised for speed, and speed is at odds with rigorous intellectual work. Asimétrica goes the other way: you talk on a walk through a wired headset, a strong model thinks it over and answers in your ear, and the phone never leaves your pocket. One model per stage, a library of your own work as canon, and a tray that loses no voice turn when the network fails. Before settling on my own calls I measured CrewAI on the same task: 6 of 10 with 96 model calls, against 9 of 10 with 10.</span></p>
-      <p class="l"><a href="https://github.com/epifaneia/asimetrica/blob/main/README.es.md#instalarla-en-el-móvil" class="es">Instalarla en el móvil →</a><a href="https://github.com/epifaneia/asimetrica#install-it-on-your-phone" class="en">Install it on your phone →</a> · <a href="https://github.com/epifaneia/asimetrica">github.com/epifaneia/asimetrica →</a></p>
-    </div>
-  </div>
-  <h3 class="grupo"><span class="es">Formación · la IA, para quien la usa</span><span class="en">Training · AI, for the people who use it</span></h3>
+
   <div class="repos uno">
     <div class="repo dest">
       <div class="k"><span class="es">Curso online · gratis y sin registro</span><span class="en">Online course · free, no sign-up</span></div>
       <h3><span class="es">Viaje por la IA</span><span class="en">A Journey Through AI</span></h3>
-      <p><span class="es">Mi curso de IA en el trabajo, escrito para cinco roles: Empleado, Management, Data analysis, Marketing e IT. En cada parada, dos caminos: cómo sacarle partido y cómo hacerlo sin poner en riesgo los datos. Cinco paradas, del chat a la herramienta a medida, con viñetas, ideas clave y preguntas, en una hora. Sin cookies, en español y en inglés, y con una página para empresas que lo quieran usar como una de sus medidas de alfabetización en IA del artículo 4 del Reglamento europeo de IA.</span><span class="en">My course on AI at work, written for five roles: Employee, Management, Data analysis, Marketing and IT. At every stop, two paths: how to get value from it and how to do it without putting data at risk. Five stops, from the chat to the custom tool, with comics, key ideas and questions, in about an hour. No cookies, in Spanish and English, and with a page for companies that want to use it as one of their AI literacy measures under Article 4 of the EU AI Act.</span></p>
+      <p><span class="es">Un curso de IA en el trabajo para gente que no es técnica, escrito para cinco roles: Empleado, Management, Data analysis, Marketing e IT. Cinco paradas, del chat a la herramienta a medida, y en cada una dos caminos: cómo sacarle partido y cómo hacerlo sin poner en riesgo los datos. Con viñetas, ideas clave y preguntas, en español y en inglés, sin cookies, y con una página para empresas que quieran usarlo con su equipo. Lo escribí y lo programé con Claude Code.</span><span class="en">A course on AI at work for non-technical people, written for five roles: Employee, Management, Data analysis, Marketing and IT. Five stops, from the chat to the custom tool, and at each one two paths: how to get value from it and how to do it without putting data at risk. With comics, key ideas and questions, in Spanish and English, with no cookies, and a page for companies that want to use it with their team. I wrote and built it with Claude Code.</span></p>
       <p class="l"><a href="https://epifaneia.dev/tutorial/" class="es">Empezar el curso →</a><a href="https://epifaneia.dev/tutorial/?lang=en" class="en">Start the course →</a> · <a href="https://epifaneia.dev/tutorial/empresas.html" class="es">para empresas →</a><a href="https://epifaneia.dev/tutorial/for-companies.html" class="en">for companies →</a> · <a href="https://github.com/epifaneia/tutorial">github.com/epifaneia/tutorial →</a></p>
     </div>
   </div>
-  <h3 class="grupo"><span class="es">El método, aguantando el cambio</span><span class="en">The method, under change</span></h3>
+
   <div class="repos uno">
-    <div class="repo dest">
-      <div class="k"><span class="es">Juego de rol · años de proyecto personal</span><span class="en">Tabletop RPG · years of personal work</span></div>
-      <h3>NOGUM</h3>
-      <p><span class="es">Mi juego de rol de mesa, y los mismos pilares en un corpus que no para quieto: más de 200 páginas en dos idiomas, cuatro productos derivados de una sola fuente y una aplicación que consume datos extraídos del propio libro. El modelo interpreta, el código determinista verifica: puertas que paran la compilación cuando el documento y los datos dejan de decir lo mismo, y 189 decisiones de diseño trazadas con su porqué. Meses cambiando a diario, y las puertas siguen cazando desincronizaciones que ninguna lectura humana había visto. La prueba de que el método aguanta el cambio, no solo la demo.</span><span class="en">My tabletop role-playing game, and the same pillars on a corpus that never sits still: more than 200 pages in two languages, four products from a single source and an app that consumes data extracted from the book itself. The model interprets, deterministic code verifies: gates that stop the build when the document and the data stop saying the same thing, and 189 design decisions traced with their rationale. Months of daily change, and the gates still catch drift no human reading had spotted. Proof that the method survives change, not just the demo.</span></p>
-      <p class="l"><a href="https://epifaneia.dev/nogum/idea.html"><span class="es">La idea en cinco minutos →</span><span class="en">The idea in five minutes →</span></a> · <a href="https://epifaneia.dev/nogum/juego.html"><span class="es">el libro →</span><span class="en">the book →</span></a> · <a href="https://epifaneia.dev/nogum/app.html"><span class="es">la app →</span><span class="en">the app →</span></a> · <a href="https://github.com/epifaneia/nogum">github.com/epifaneia/nogum →</a></p>
+    <div class="repo premio">
+      <div>
+        <div class="k"><span class="es">Juego de rol · oro en los AI Creativity Awards 2026</span><span class="en">Role-playing game · gold at the AI Creativity Awards 2026</span></div>
+        <h3>NOGUM</h3>
+        <p><span class="es">Mi juego de rol de mesa, construido con IA: un manual de más de 200 páginas en español y en inglés, una versión corta y una app web que configura la partida. La IA propone y el código comprueba: si el libro y los datos de la app dejan de decir lo mismo, la compilación se para. Ganó el oro en la categoría Responsible AI Creativity, y el jurado destacó justo eso: las comprobaciones que contrastan las tablas de probabilidad del libro con los cálculos del juego.</span><span class="en">My tabletop role-playing game, built with AI: a manual of more than 200 pages in Spanish and English, a short version and a web app that sets up the game. AI proposes and code checks: if the book and the app's data stop saying the same thing, the build stops. It won gold in the Responsible AI Creativity category, and the jury pointed to exactly that: the checks that compare the book's probability tables with the game's calculations.</span></p>
+        <p class="l"><a href="https://epifaneia.dev/nogum/idea.html"><span class="es">La idea en cinco minutos →</span><span class="en">The idea in five minutes →</span></a> · <a href="https://epifaneia.dev/nogum/app.html"><span class="es">la app →</span><span class="en">the app →</span></a> · <a href="https://epifaneia.itch.io/nogum"><span class="es">descargarlo gratis →</span><span class="en">download it free →</span></a> · <a href="https://github.com/epifaneia/nogum">github.com/epifaneia/nogum →</a></p>
+      </div>
+      <a href="https://aicreativityawards.com/results/project/AICA-D244BA85"><img class="laurel es" src="premio-aica-2026-es.png" alt="AI Creativity Awards 2026, premio Oro"><img class="laurel en" src="premio-aica-2026-en.png" alt="AI Creativity Awards 2026, Gold award"></a>
     </div>
   </div>
-  <p class="cierre"><span class="es">Mido primero. Decido sobre evidencia.</span><span class="en">I measure first. I decide on evidence.</span></p>
+
+  <div class="repos">
+    <div class="repo">
+      <div class="k"><span class="es">En uso real · 2026</span><span class="en">In real use · 2026</span></div>
+      <h3>reqif-extractor</h3>
+      <p><span class="es">Para un ingeniero de un proveedor de automoción: pasa las especificaciones en PDF de sus clientes al formato que importa su herramienta de requisitos. El modelo se inventaba identificadores (167 de 170), así que el código solo acepta los que aparecen literales en el documento. En uso de junio a septiembre de 2026, cada entrega revisada por él.</span><span class="en">For an engineer at an automotive supplier: turns his customers' PDF specifications into the format his requirements tool imports. The model invented identifiers (167 of 170), so code only accepts those that appear verbatim in the document. In use from June to September 2026, every delivery reviewed by him.</span></p>
+      <p class="l"><a href="https://github.com/epifaneia/reqif-extractor">github.com/epifaneia/reqif-extractor →</a></p>
+    </div>
+    <div class="repo">
+      <div class="k"><span class="es">Web · se prueba en el navegador</span><span class="en">Web · try it in the browser</span></div>
+      <h3>Neuralib</h3>
+      <p><span class="es">Una biblioteca web en Django con 300 libros y un bibliotecario de IA que recomienda en lenguaje natural. Solo recomienda libros del catálogo y cita la línea del resumen que lo respalda; el código comprueba que la cita existe antes de enseñarla. Libro esperado en 48 de 50 preguntas escritas a mano, y 72 tests automáticos.</span><span class="en">A Django web library with 300 books and an AI librarian that recommends in plain language. It only recommends books in the catalog and quotes the summary line that backs it; code checks the quote exists before showing it. Expected book in 48 of 50 hand-written questions, and 72 automated tests.</span></p>
+      <p class="l"><a href="https://neuralib-m8q6.onrender.com"><span class="es">Probarla →</span><span class="en">Try it →</span></a> · <a href="https://github.com/epifaneia/neuralib">GitHub →</a></p>
+    </div>
+    <div class="repo">
+      <div class="k"><span class="es">App Android · TypeScript</span><span class="en">Android app · TypeScript</span></div>
+      <h3>Asimétrica</h3>
+      <p><span class="es">Una app en React Native (Expo) para pensar en voz alta paseando: hablas por unos auriculares y un modelo te contesta al oído, sin perder un turno aunque falle la red. Antes de quedarme con llamadas propias medí CrewAI en la misma tarea: 6 de 10 con 96 llamadas, frente a 9 de 10 con 10.</span><span class="en">A React Native (Expo) app for thinking out loud on a walk: you talk through a headset and a model answers in your ear, without losing a turn when the network fails. Before settling on my own calls I measured CrewAI on the same task: 6 of 10 with 96 calls, against 9 of 10 with 10.</span></p>
+      <p class="l"><a href="https://github.com/epifaneia/asimetrica/blob/main/README.es.md#instalarla-en-el-móvil" class="es">Instalarla →</a><a href="https://github.com/epifaneia/asimetrica#install-it-on-your-phone" class="en">Install it →</a> · <a href="https://github.com/epifaneia/asimetrica">GitHub →</a></p>
+    </div>
+  </div>
+  <p class="mas"><span class="es">Más proyectos, todos con su código, en <a href="https://github.com/epifaneia">github.com/epifaneia →</a></span><span class="en">More projects, all with their code, at <a href="https://github.com/epifaneia">github.com/epifaneia →</a></span></p>
 </section>
 
-<!-- ================= CINCO PASOS ================= -->
-<section id="pasos">
-  <h2><span class="k"><span class="es">El método</span><span class="en">The method</span></span>
-    <span class="es">Cualquier app con IA tiene cinco pasos</span><span class="en">Every AI app has five steps</span></h2>
-  <p class="lede">
-    <span class="es">A veces uno está vacío, a veces dos van pegados, pero están. Antes de construir, la pregunta es siempre la misma: ¿en cuál de los cinco hay una mejora enorme esperando? Casi nunca es en el cuarto.</span>
-    <span class="en">Sometimes one is empty, sometimes two are glued together, but they are always there. Before building, the question is always the same: which of the five holds the big improvement? Almost never the fourth.</span>
-  </p>
-  <div class="pasos">
-    <div class="paso"><b>1 · <span class="es">Limpieza</span><span class="en">Cleaning</span></b><span class="es">Lo que llega (PDF, audio, correo, Excel) se convierte en texto íntegro con metadatos: página, minuto, hablante, fecha.</span><span class="en">Whatever arrives (PDF, audio, email, spreadsheets) becomes complete text with metadata: page, minute, speaker, date.</span></div>
-    <div class="paso"><b>2 · <span class="es">Contexto</span><span class="en">Context</span></b><span class="es">El modelo recibe lo justo, identificado, y no se paga dos veces por lo mismo.</span><span class="en">The model gets exactly what it needs, addressable by id, and nothing is paid for twice.</span></div>
-    <div class="paso"><b>3 · <span class="es">Guardarraíl de entrada</span><span class="en">Input guardrail</span></b><span class="es">Lo que el modelo puede decir se acota antes de que hable: esquema, enumeraciones cerradas sacadas de la fuente, presupuesto.</span><span class="en">What the model may say is bounded before it speaks: schema, closed enums taken from the source, budget.</span></div>
-    <div class="paso llm"><b>4 · <span class="es">Proceso</span><span class="en">Process</span></b><span class="es">La llamada. Una, acotada. Cadenas, bucles o agentes solo cuando lo anterior no llega, y diciendo por qué.</span><span class="en">The call. One, bounded. Chains, loops or agents only when that does not suffice, and saying why.</span></div>
-    <div class="paso"><b>5 · <span class="es">Guardarraíl de salida</span><span class="en">Output guardrail</span></b><span class="es">Lo que dijo el modelo se verifica por código contra la fuente. Ante la duda, se degrada y se marca. Nunca se corrige.</span><span class="en">What the model said is verified in code against the source. When in doubt, degrade and flag. Never patch.</span></div>
-  </div>
-  <div class="leyenda">
-    <span><i style="background:var(--verde)"></i><span class="es">determinista · el código garantiza</span><span class="en">deterministic · code guarantees</span></span>
-    <span><i style="background:var(--ambar)"></i><span class="es">el modelo interpreta</span><span class="en">the model interprets</span></span>
-  </div>
-  <p style="margin-top:22px">
-    <span class="es"><strong>Lo medido.</strong> Con los pasos 1, 2, 3 y 5 bien hechos, lo que queda en medio cabe en una llamada simple. En CTSM, un modelo local de 14B, en una GPU de 6 GB apoyada en la CPU y a unos dos minutos por requisito, acierta los 9 requisitos de la prueba contra un ground truth hecho a mano, sin un solo falso «cumple». El paso 5 caza lo que un umbral de parecido deja pasar: el modelo citó «4 to 16 MHz» y el manual dice «3 to 25». En reqif-extractor, sin el paso 5, el modelo inventaba 167 de 170 identificadores.</span>
-    <span class="en"><strong>Measured.</strong> With steps 1, 2, 3 and 5 done properly, what is left in the middle fits in one simple call. In CTSM, a local 14B model, on a 6 GB GPU helped by the CPU at about two minutes per requirement, gets all 9 test requirements right against a hand-built ground truth, with not a single false "compliant". Step 5 catches what a similarity threshold lets through: the model quoted "4 to 16 MHz" and the manual says "3 to 25". In reqif-extractor, without step 5, the model invented 167 of 170 identifiers.</span>
-  </p>
-</section>
-
-<!-- ================= REGULACIÓN ================= -->
-<section id="regulacion">
-  <h2><span class="k"><span class="es">Regulación</span><span class="en">Regulation</span></span>
-    <span class="es">Diseñado para auditarse</span><span class="en">Built to be audited</span></h2>
-  <p class="lede">
-    <span class="es">Lo que la norma pide de un sistema con IA es lo que siempre pidió de un sistema crítico: saber quién hizo qué, que el dato no se escape y que el error tenga límite. Esto es lo que ya hace el código en los pipelines de IA (CTSM, reqif-extractor, el estudio de viabilidad, askhub y el kit). Lo que no es código, contratos, procesos y formación, está <a href="servicios.html#regulacion">aquí</a>.</span>
-    <span class="en">What regulation asks of a system with AI is what it always asked of a critical system: know who did what, keep the data from escaping and put a limit on error. This is what the code already does in the AI pipelines (CTSM, reqif-extractor, the feasibility study, askhub and the kit). The part that is not code, contracts, processes and training, is <a href="servicios.html#regulacion">here</a>.</span>
-  </p>
-  <div class="grid3">
-    <div class="card b">
-      <span class="cab"><span class="es">1 · Trazabilidad</span><span class="en">1 · Traceability</span></span>
-      <h3><span class="es">Quién hizo qué</span><span class="en">Who did what</span></h3>
-      <p><span class="es">Cada llamada al modelo deja una línea en un registro de custodia: quién la lanzó, con qué motor, si el dato salió de la máquina, su tamaño y su hash. Nunca el texto. Y una firma que se verifica antes de entregar.</span><span class="en">Every model call leaves a line in a custody ledger: who ran it, on which engine, whether the data left the machine, its size and its hash. Never the text. And a signature that is verified before delivery.</span></p>
-      <div class="iso">ISO/IEC 42001</div>
-    </div>
-    <div class="card s">
-      <span class="cab"><span class="es">2 · Custodia del dato</span><span class="en">2 · Data custody</span></span>
-      <h3><span class="es">Dónde vive y quién lo ve</span><span class="en">Where it lives and who sees it</span></h3>
-      <p><span class="es">Modelo en local por defecto en CTSM y Ordena. Cuando algo va a la nube, el README lo dice y el registro lo apunta. Ninguna clave en el código ni en git.</span><span class="en">Local model by default in CTSM and Ordena. When something goes to the cloud, the README says so and the ledger records it. No keys in the code or in git.</span></p>
-      <div class="iso">ISO/IEC 27001 · TISAX · <span class="es">RGPD</span><span class="en">GDPR</span> · EU AI Act</div>
-    </div>
-    <div class="card o">
-      <span class="cab"><span class="es">3 · Verificación y riesgo</span><span class="en">3 · Verification and risk</span></span>
-      <h3><span class="es">El error tiene límite</span><span class="en">Error has a limit</span></h3>
-      <p><span class="es">Cada cita se comprueba por código contra la fuente; lo que no se sostiene se degrada y se marca, nunca se corrige. Cada herramienta lleva su medición contra un ground truth y sus limitaciones por escrito.</span><span class="en">Every quote is checked in code against the source; whatever does not hold is downgraded and flagged, never patched. Every tool carries its measurement against a ground truth and its limitations in writing.</span></p>
-      <div class="iso">ISO/IEC 23894</div>
-    </div>
-  </div>
-  <p class="l" style="margin-top:22px;font-weight:600;font-size:.95rem">
-    <span class="es"><a href="https://github.com/epifaneia/ctsm/blob/main/README.es.md#seguridad-y-regulaci%C3%B3n">El capítulo de seguridad de cada README, herramienta por herramienta →</a></span>
-    <span class="en"><a href="https://github.com/epifaneia/ctsm#security--regulation">The security chapter of every README, tool by tool →</a></span>
-  </p>
-</section>
-
-<!-- ================= EL VIAJE ================= -->
-<section id="viaje">
-  <h2><span class="k"><span class="es">El viaje</span><span class="en">The journey</span></span>
-    <span class="es">Quién soy</span><span class="en">About me</span></h2>
-  <p class="lede">
-    <span class="es"><strong>Epifaneia.</strong> Del griego ἐπιφάνεια: la manifestación de los dioses. El susurro divino. Las palabras que ya no puedes olvidar. La idea feliz que rompe un paradigma.</span>
-    <span class="en"><strong>Epifaneia.</strong> From the Greek ἐπιφάνεια: the manifestation of the gods. The divine whisper. The words you can no longer forget. The sudden idea that breaks a paradigm.</span>
+<!-- ================= QUIÉN SOY ================= -->
+<section id="quien">
+  <h2><span class="k"><span class="es">Quién soy</span><span class="en">About me</span></span>
+    <span class="es">Del otro lado del problema</span><span class="en">From the other side of the problem</span></h2>
+  <p>
+    <span class="es">Llevo años al otro lado de las herramientas: atendiendo a clientes, casi siempre en inglés, analizando riesgo y formando a agentes, y hoy en Foundever, en la campaña de Airbnb. Ahí aprendí lo que más uso al construir: escuchar un problema y entender qué necesita de verdad quien lo cuenta.</span>
+    <span class="en">I have spent years on the other side of the tools: supporting customers, almost always in English, analysing risk and training agents, and today at Foundever, on the Airbnb programme. That is where I learned what I use most when I build: listening to a problem and understanding what the person telling it really needs.</span>
   </p>
   <p>
-    <span class="es">He perseguido siempre esa sensación. La física me enamoró cuando entendí que el mundo de lo absurdamente pequeño y el mundo de lo incomprensiblemente grande rompen todos nuestros conceptos previos. La filosofía hizo lo propio con el alma humana y con la política, y me dio unas lecciones de humildad epistemológica que rompieron por completo la belleza matemática del laboratorio. Ahora, la IA. Todo lo que creía posible se rompe cada año. Qué digo. Cada mes.</span>
-    <span class="en">I have always chased that feeling. Physics made me fall in love when I understood that the world of the absurdly small and the world of the incomprehensibly large break every concept we came with. Philosophy did the same with the human soul and with politics, and taught me lessons in epistemic humility that shattered the mathematical beauty of the laboratory. Now, AI. Everything I believed possible breaks every year. Make that every month.</span>
+    <span class="es">Me formé como desarrollador full stack en Code Institute, y en Konecta automaticé con Python los informes del equipo, de unas 4 horas al día a minutos. Hoy construyo con asistentes de IA: la IA escribe rápido, y mi trabajo es acotar la tarea, revisar lo que genera y probarlo antes de darlo por bueno.</span>
+    <span class="en">I trained as a full-stack developer at Code Institute, and at Konecta I automated the team's reports with Python, from about 4 hours a day to minutes. Today I build with AI coding assistants: AI writes fast, and my job is to scope the task, review what it writes and test it before I call it done.</span>
   </p>
-  <p>
-    <span class="es">De cada viaje extraje lecciones que caben en una hoja de papel y que cambiaron mi visión del mundo para siempre. Aquí comparto las que cambiaron mi forma de trabajar. Si el proyecto rueda, comparto el resto.</span>
-    <span class="en">From each journey I took lessons that fit on a sheet of paper and changed how I see the world for good. Here I share the ones that changed how I work. If the project rolls, I will share the rest.</span>
-  </p>
-  <h3><span class="es">De dónde vengo</span><span class="en">Where I come from</span></h3>
-  <p>
-    <span class="es">Mi viaje no se entiende sin ninguno de sus pasos. La física me dio la base. La filosofía me enseñó a no confiar en ella. El código, a convertir la lógica en máquinas vivas. Y estudiar la IA no fue estudiarla en el vacío: fue hacer que todas las piezas encajaran. De ese viaje nacen los cinco pasos de diseño y los pilares de seguridad.</span>
-    <span class="en">My journey makes no sense without any one of its steps. Physics gave me the base. Philosophy taught me not to trust it. Code, to turn logic into living machines. And studying AI was not studying it in a vacuum: it was making all the pieces fit. From that journey come the five design steps and the security pillars.</span>
-  </p>
-  <p>
-    <span class="es">Parecen una idea feliz, pero fueron el fruto de un estudio apasionado sobre una base amplia. Además, tuve la suerte de poner mis ideas en práctica en los entornos más sujetos a normativa: la automoción.</span>
-    <span class="en">They look like a flash of insight, but they were the fruit of passionate study on a broad base. And I was lucky enough to put my ideas into practice in the environments most bound by regulation: automotive.</span>
-  </p>
-  <p>
-    <span class="es">Y funcionaba. La idea terminó. Comienza el trabajo. He semiautomatizado la creación de herramientas de automatización.</span>
-    <span class="en">And it worked. The idea is finished. The work begins. I have semi-automated the making of automation tools.</span>
-  </p>
-  <h3><span class="es">Trayectoria</span><span class="en">Career</span></h3>
   <dl class="tray">
-    <dt>2026 · <span class="es">jun – sep</span><span class="en">Jun – Sep</span></dt><dd><span class="es">Encargos recurrentes de conversión a ReqIF para un ingeniero senior de un proveedor de automoción Tier 1, con reqif-extractor.</span><span class="en">Recurring ReqIF conversion engagements for a senior engineer at a Tier 1 automotive supplier, with reqif-extractor.</span></dd>
-    <dt>2024 – <span class="es">hoy</span><span class="en">now</span></dt><dd><span class="es">Gestor bilingüe en Foundever (campaña de Airbnb), en paralelo a Epifaneia.</span><span class="en">Bilingual account specialist at Foundever (Airbnb programme), in parallel with Epifaneia.</span></dd>
-    <dt>2024 · <span class="es">mar – dic</span><span class="en">Mar – Dec</span></dt><dd><span class="es">Konecta: empecé como teleoperador de ventas y entré en el proyecto de automatización del sistema de KPIs, en Python.</span><span class="en">Konecta: started as a telesales agent and joined the project automating the KPI system, in Python.</span></dd>
-    <dt>2023 – 2024</dt><dd><span class="es">Diploma en desarrollo full stack, Code Institute, con crédito universitario.</span><span class="en">Full stack development diploma, Code Institute, university credit-rated.</span></dd>
-    <dt>2017 – 2023</dt><dd><span class="es">Análisis de riesgo, calidad y formación en Irlanda y España; QA de software y líder de equipo en Media Interactiva.</span><span class="en">Risk analysis, quality and training in Ireland and Spain; software QA and team lead at Media Interactiva.</span></dd>
+    <dt>2026 · <span class="es">jun – sep</span><span class="en">Jun – Sep</span></dt><dd><span class="es">reqif-extractor, en uso real para un ingeniero de un proveedor de automoción.</span><span class="en">reqif-extractor, in real use for an engineer at an automotive supplier.</span></dd>
+    <dt>2025 – <span class="es">hoy</span><span class="en">now</span></dt><dd><span class="es">Gestor bilingüe en Foundever (campaña de Airbnb).</span><span class="en">Bilingual account specialist at Foundever (Airbnb programme).</span></dd>
+    <dt>2024 · <span class="es">mar – dic</span><span class="en">Mar – Dec</span></dt><dd><span class="es">Konecta: de teleoperador de ventas al proyecto de automatización de los KPIs, en Python.</span><span class="en">Konecta: from telesales agent to the project automating the KPIs, in Python.</span></dd>
+    <dt>2023 – 2024</dt><dd><span class="es">Diploma en desarrollo full stack, Code Institute, con crédito universitario.</span><span class="en">Full-stack development diploma, Code Institute, university credit-rated.</span></dd>
+    <dt>2019 – 2023</dt><dd><span class="es">Análisis de riesgo, calidad y formación en Irlanda y España; QA de software y líder de equipo en Media Interactiva.</span><span class="en">Risk analysis, quality and training in Ireland and Spain; software QA and team lead at Media Interactiva.</span></dd>
     <dt><span class="es">Antes</span><span class="en">Before</span></dt><dd><span class="es">Física y Filosofía en la Universidad de Sevilla.</span><span class="en">Physics and Philosophy at the University of Seville.</span></dd>
   </dl>
-  <p class="herr"><span class="es">Con qué trabajo:</span><span class="en">What I work with:</span> Python · pandas · SQL · PostgreSQL · FastAPI · Django · Streamlit · Keras · Ollama · Gemini · ReqIF/XML (lxml) · Docling · PyMuPDF · Git</p>
-  <p class="l" style="font-weight:600;font-size:.95rem"><span class="es"><a href="cv/Daniel_Martin_AI_Engineer_ES.pdf">CV en PDF →</a> · <a href="cv/Daniel_Martin_AI_Engineer_EN.pdf">in English →</a> · <a href="https://github.com/epifaneia/cv">el código que lo genera →</a></span><span class="en"><a href="cv/Daniel_Martin_AI_Engineer_EN.pdf">CV as PDF →</a> · <a href="cv/Daniel_Martin_AI_Engineer_ES.pdf">en español →</a> · <a href="https://github.com/epifaneia/cv">the code that builds it →</a></span></p>
-  <p>
-    <span class="es">Cada vuelta entrega algo usable. Cada día mejora. Hoy ya se puede usar.</span>
-    <span class="en">Every iteration ships something usable. Every day it gets better. Today it can already be used.</span>
-  </p>
+  <p class="herr"><span class="es">Con qué trabajo:</span><span class="en">What I work with:</span> Claude Code · TypeScript · React (React Native) · JavaScript · Python · Django · FastAPI · SQL · PostgreSQL · <span class="es">APIs REST</span><span class="en">REST APIs</span> · Git</p>
 </section>
 
 <!-- ================= CONTACTO ================= -->
@@ -443,7 +243,7 @@ footer .sutil a{color:#8a8f96}
   <h2><span class="k"><span class="es">Contacto</span><span class="en">Contact</span></span>
     <span class="es">Escríbeme</span><span class="en">Get in touch</span></h2>
   <p class="disp"><span class="es">Disponibilidad inmediata · Sevilla o remoto · español e inglés (C1)</span><span class="en">Available now · Seville or remote · Spanish and English (C1)</span></p>
-  <p><a class="cta" href="mailto:danielmartin@epifaneia.dev">danielmartin@epifaneia.dev</a> <a class="cta2" href="https://www.linkedin.com/in/epifaneia">LinkedIn</a> <a class="cta2" href="https://github.com/epifaneia">GitHub</a> <span class="es"><a class="cta2" href="cv/Daniel_Martin_AI_Engineer_ES.pdf">CV</a></span><span class="en"><a class="cta2" href="cv/Daniel_Martin_AI_Engineer_EN.pdf">CV</a></span> <a class="cta2" href="https://www.youtube.com/@epifaneiadev">YouTube</a></p>
+  <p><a class="cta" href="mailto:danielmartin@epifaneia.dev">danielmartin@epifaneia.dev</a> <a class="cta2" href="https://www.linkedin.com/in/epifaneia">LinkedIn</a> <a class="cta2" href="https://github.com/epifaneia">GitHub</a> <span class="es"><a class="cta2" href="cv/Daniel_Martin_Desarrollador_IA_ES.pdf">CV</a></span><span class="en"><a class="cta2" href="cv/Daniel_Martin_AI_Developer_EN.pdf">CV</a></span></p>
 </section>
 
 </div>
@@ -451,11 +251,7 @@ footer .sutil a{color:#8a8f96}
 
 <footer>
 <div class="wrap">
-  <div><span class="es">Daniel Martín · epifaneia · Sin cookies, sin analítica, sin nada que salga de tu navegador.</span><span class="en">Daniel Martín · epifaneia · No cookies, no analytics, nothing leaves your browser.</span></div>
-  <div class="sutil">
-    <span class="es">Fuera del núcleo, una mente que diseña. <a href="https://epifaneia.dev/nogum/">Un juego que se juega con IA</a>.</span>
-    <span class="en">Outside the core, a mind that designs. <a href="https://epifaneia.dev/nogum/">A game played with AI</a>.</span>
-  </div>
+  <div><span class="es">Daniel Martín · Sin cookies, sin analítica, sin nada que salga de tu navegador.</span><span class="en">Daniel Martín · No cookies, no analytics, nothing leaves your browser.</span></div>
 </div>
 </footer>
 
