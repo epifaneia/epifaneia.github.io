@@ -84,7 +84,19 @@ p{margin:0 0 14px}
 .repo p{font-size:.95rem;color:var(--tinta)}
 .repo .l{font-weight:600;font-size:.92rem;margin:0}
 .repo .laurel{width:150px;height:150px;display:block}
+.repo.video{display:grid;grid-template-columns:1fr 320px;gap:26px;align-items:center}
+.repo.video img{width:100%;height:auto;aspect-ratio:16/9;display:block;border-radius:4px}
 .mas{font-size:.95rem;color:var(--suave);margin-top:8px}
+/* cómo construyo: cuatro pasos de código y uno de modelo */
+.pasos{list-style:none;margin:0 0 26px;padding:0;display:grid;gap:8px}
+.paso{display:grid;grid-template-columns:210px 1fr 1fr;gap:6px 26px;padding:18px 20px;border-radius:6px;background:var(--verde-bg)}
+.paso.modelo{background:var(--oro-bg)}
+.paso h3{margin:0;font-size:1.02rem;line-height:1.35}
+.paso .q{display:block;font:500 .72rem/1.5 var(--mono);color:var(--verde);margin-top:4px}
+.paso.modelo .q{color:var(--oro)}
+.paso p{margin:0;font-size:.95rem;line-height:1.5}
+.paso p+p{color:var(--suave)}
+#pasos>p:not(.lede){max-width:760px}
 /* quién soy */
 #quien p{max-width:760px}
 .tray{display:grid;grid-template-columns:max-content 1fr;gap:8px 18px;margin:26px 0;max-width:760px}
@@ -110,7 +122,8 @@ footer{padding:44px 0 64px;border-top:1px solid var(--linea);color:var(--suave);
   h2{font-size:1.45rem}
   .repos,.hechos{grid-template-columns:1fr}
   .hechos{padding-bottom:36px}
-  .repo.premio{grid-template-columns:1fr}
+  .repo.premio,.repo.video,.paso{grid-template-columns:1fr}
+  .repo.video>a{order:-1}
   .repo .laurel{width:120px;height:120px}
 }
 @media (max-width:560px){.tray{grid-template-columns:1fr;gap:2px}.tray dd{margin-bottom:10px}}
@@ -123,6 +136,7 @@ footer{padding:44px 0 64px;border-top:1px solid var(--linea);color:var(--suave);
   <a class="logo" href="#top">Daniel Martín</a>
   <nav>
     <a href="#proyectos"><span class="es">Proyectos</span><span class="en">Projects</span></a>
+    <a href="#pasos"><span class="es">Cómo construyo</span><span class="en">How I build</span></a>
     <a href="#quien"><span class="es">Quién soy</span><span class="en">About me</span></a>
     <a href="cv/Daniel_Martin_Desarrollador_IA_ES.pdf" class="es">CV</a><a href="cv/Daniel_Martin_AI_Developer_EN.pdf" class="en">CV</a>
     <a href="#contacto"><span class="es">Contacto</span><span class="en">Contact</span></a>
@@ -181,6 +195,18 @@ footer{padding:44px 0 64px;border-top:1px solid var(--linea);color:var(--suave);
   </div>
 
   <div class="repos uno">
+    <div class="repo video">
+      <div>
+        <div class="k"><span class="es">Lección animada · con voz y examen</span><span class="en">Animated lesson · with voice and quiz, in Spanish</span></div>
+        <h3><span class="es">De un documento a una lección</span><span class="en">From a document to a lesson</span></h3>
+        <p><span class="es">Entra un texto del BOE, el decreto sobre trabajar con pantallas, y sale una lección de dos minutos y medio con voz, subtítulos y examen, en el formato que leen campus como Moodle. Cada frase enseña el artículo del que sale, y nada se publica sin la firma de una persona. El primer borrador lo escribe un modelo que corre en mi ordenador; las correcciones y la animación están hechas con Claude Code.</span><span class="en">A legal text goes in, the Spanish decree on working with screens, and out comes a two-and-a-half-minute lesson with voice, subtitles and a quiz, in the format that platforms like Moodle read. Every sentence shows the article it comes from, and nothing is published without a person’s signature. The first draft is written by a model running on my own computer; the corrections and the animation are done with Claude Code.</span></p>
+        <p class="l"><a href="https://epifaneia.dev/minicurso/"><span class="es">Ver la lección →</span><span class="en">Watch the lesson →</span></a> · <a href="https://epifaneia.dev/minicurso/revision.html"><span class="es">cada frase, con su artículo →</span><span class="en">every sentence, with its article →</span></a> · <a href="https://github.com/epifaneia/minicurso">GitHub →</a></p>
+      </div>
+      <a href="https://epifaneia.dev/minicurso/" tabindex="-1" aria-hidden="true"><img src="leccion-animada.jpg" width="960" height="540" loading="lazy" alt=""></a>
+    </div>
+  </div>
+
+  <div class="repos uno">
     <div class="repo">
       <div class="k"><span class="es">Web para agencias · se prueba con tu email</span><span class="en">Web app for agencies · try it with your email</span></div>
       <h3><span class="es">Portal de aprobación</span><span class="en">Approval portal</span></h3>
@@ -222,6 +248,25 @@ footer{padding:44px 0 64px;border-top:1px solid var(--linea);color:var(--suave);
     </div>
   </div>
   <p class="mas"><span class="es">Más proyectos, todos con su código, en <a href="https://github.com/epifaneia">github.com/epifaneia →</a></span><span class="en">More projects, all with their code, at <a href="https://github.com/epifaneia">github.com/epifaneia →</a></span></p>
+</section>
+
+<!-- ================= CÓMO CONSTRUYO ================= -->
+<section id="pasos">
+  <h2><span class="k"><span class="es">Cómo construyo</span><span class="en">How I build</span></span>
+    <span class="es">Cualquier app con IA tiene cinco pasos</span><span class="en">Every AI app has five steps</span></h2>
+  <p class="lede">
+    <span class="es">A veces uno está vacío, a veces dos van pegados, pero están. Solo el cuarto necesita un modelo; los otros cuatro son código, que hace siempre lo mismo. Antes de construir, la pregunta es siempre la misma: ¿en cuál de los cinco hay una mejora enorme esperando? Casi nunca es en el cuarto.</span><span class="en">Sometimes one is empty, sometimes two are glued together, but they are always there. Only the fourth needs a model; the other four are code, which always does the same thing. Before building, the question is always the same: which of the five holds the big improvement? Almost never the fourth.</span>
+  </p>
+  <ol class="pasos">
+    <li class="paso"><h3>1 · <span class="es">Limpieza</span><span class="en">Cleaning</span><span class="q"><span class="es">código</span><span class="en">code</span></span></h3><p><span class="es">Lo que llega (un PDF, un audio, un correo, un Excel) se convierte en texto completo que recuerda de dónde sale: página, minuto, quién habla, fecha.</span><span class="en">Whatever arrives (a PDF, an audio file, an email, a spreadsheet) becomes complete text that remembers where it came from: page, minute, speaker, date.</span></p><p><span class="es">En la lección animada: el decreto del BOE se parte en frases, cada una con su artículo.</span><span class="en">In the animated lesson: the decree is split into sentences, each one with its article.</span></p></li>
+    <li class="paso"><h3>2 · <span class="es">Contexto</span><span class="en">Context</span><span class="q"><span class="es">código</span><span class="en">code</span></span></h3><p><span class="es">El modelo recibe lo justo, identificado, y no se paga dos veces por lo mismo.</span><span class="en">The model gets exactly what it needs, identified, and nothing is paid for twice.</span></p><p><span class="es">En la lección animada: un plan reparte las frases entre las cinco escenas.</span><span class="en">In the animated lesson: a plan shares the sentences out among the five scenes.</span></p></li>
+    <li class="paso"><h3>3 · <span class="es">Guardarraíl de entrada</span><span class="en">Input guardrail</span><span class="q"><span class="es">código</span><span class="en">code</span></span></h3><p><span class="es">Lo que el modelo puede decir se acota antes de que hable: opciones cerradas sacadas de la fuente, un formato fijo y un presupuesto.</span><span class="en">What the model may say is bounded before it speaks: closed options taken from the source, a fixed format and a budget.</span></p><p><span class="es">En la lección animada: el modelo solo puede citar frases numeradas que existen.</span><span class="en">In the animated lesson: the model can only quote numbered sentences that exist.</span></p></li>
+    <li class="paso modelo"><h3>4 · <span class="es">Proceso</span><span class="en">Process</span><span class="q"><span class="es">modelo</span><span class="en">model</span></span></h3><p><span class="es">La llamada al modelo. Una, acotada. Cadenas, bucles o agentes, solo cuando lo anterior no llega, y diciendo por qué.</span><span class="en">The call to the model. One, bounded. Chains, loops or agents only when that does not suffice, and saying why.</span></p><p><span class="es">En la lección animada: redacta tres puntos y una pregunta por escena.</span><span class="en">In the animated lesson: it writes three points and one question per scene.</span></p></li>
+    <li class="paso"><h3>5 · <span class="es">Guardarraíl de salida</span><span class="en">Output guardrail</span><span class="q"><span class="es">código</span><span class="en">code</span></span></h3><p><span class="es">El código compara lo que dijo el modelo con la fuente. Ante la duda lo marca, y nunca lo corrige por su cuenta.</span><span class="en">Code compares what the model said with the source. When in doubt it flags it, and it never fixes it on its own.</span></p><p><span class="es">En la lección animada: marca, por ejemplo, un «debe» donde la ley dice «puede».</span><span class="en">In the animated lesson: it flags, for example, a “must” where the law says “may”.</span></p></li>
+  </ol>
+  <p><span class="es"><strong>Lo medido.</strong> En <a href="https://github.com/epifaneia/reqif-extractor">reqif-extractor</a>, sin el paso 5, el modelo inventaba 167 de 170 identificadores. En <a href="https://github.com/epifaneia/ctsm">CTSM</a> citó «4 to 16 MHz» donde el manual dice «3 to 25», y el código lo rechazó.</span><span class="en"><strong>Measured.</strong> In <a href="https://github.com/epifaneia/reqif-extractor">reqif-extractor</a>, without step 5, the model invented 167 of 170 identifiers. In <a href="https://github.com/epifaneia/ctsm">CTSM</a> it quoted “4 to 16 MHz” where the manual says “3 to 25”, and code rejected it.</span></p>
+  <p><span class="es"><strong>Y lo que el código no ve.</strong> En la lección, el modelo escribió que la empresa da un reposapiés a quien lo necesite; la ley dice a quien lo desee. Ningún aviso saltó: salió al revisar el guion entero, con Claude Code. Por eso nada se publica hasta que una persona lo lee y lo firma.</span><span class="en"><strong>And what code does not see.</strong> In the lesson, the model wrote that the company gives a footrest to anyone who needs one; the law says anyone who wants one. No flag went up: it came out when the whole script was reviewed, with Claude Code. That is why nothing is published until a person reads it and signs it.</span></p>
+  <p class="mas"><span class="es">Las piezas de cada paso, para reutilizarlas en otros proyectos, en <a href="https://github.com/epifaneia/toolkit">github.com/epifaneia/toolkit →</a></span><span class="en">The pieces for each step, to reuse in other projects, at <a href="https://github.com/epifaneia/toolkit">github.com/epifaneia/toolkit →</a></span></p>
 </section>
 
 <!-- ================= QUIÉN SOY ================= -->
